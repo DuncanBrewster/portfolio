@@ -17,7 +17,7 @@ span{
     height: 3px;
     background-color: black;
     transform-origin: left;
-    transition: all 1.3s ease;
+    transition: all .7s ease;
     border-radius: 2px;
 }
 

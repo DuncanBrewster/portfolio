@@ -285,6 +285,8 @@
     font-weight: bold;
     color: #7bd09b;
     transition: .3s ease-in-out;
+    justify-content: center;
+    display: flex;
 }
 
 .i-desc{

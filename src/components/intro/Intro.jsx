@@ -32,7 +32,7 @@ const Intro = () => {
                     <h1 className="i-name">DUNCAN BREWSTER</h1>
                     <div className="i-title">
                         <div className="i-title-wrapper">
-                            <div className="i-title-item" >WEB DEVELOPER</div>
+                            <div className="i-title-item" >SOFTWARE DEVELOPER</div>
                             <div className="i-title-item" >UI/UX DESIGNER</div>
                         </div>
                     </div>

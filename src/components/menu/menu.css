@@ -9,7 +9,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: all 1.2s ease;
+    transition: all .7s ease;
     box-shadow: 0 10px 20px -8px rgba(0, 0, 0,.7);
     border-bottom-left-radius: 15px;
     min-height: 350px;
