@@ -9,11 +9,11 @@ export const products = [
     },
     {
       id: 2,
-      title: "COLOR GENERATOR",
-      tech: "React",
-      desc: "Receive tints and shades of an entered color and copy to clipboard with a single click.",
-      img: "https://user-images.githubusercontent.com/87501964/148623754-cf33cedd-bd9e-4e95-8952-02cd8b7722fa.png",
-      link: "https://duncan-color-generator.netlify.app/",
+      title: "BREWERY WAITLIST",
+      tech: "React / CoPilot / Local Storage",
+      desc: "Search and filter through breweries from the Open Brewery DB API.",
+      img: "https://private-user-images.githubusercontent.com/87501964/724392034-b6ef909c-94c1-4726-896a-05dc5a75ed18.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYwOTQwMDgsIm5iZiI6MTc5NjA5MzcwOCwicGF0aCI6Ii84NzUwMTk2NC83MjQzOTIwMzQtYjZlZjkwOWMtOTRjMS00NzI2LTg5NmEtMDVkYzVhNzVlZDE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjAxVDAyNTUwOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThhZDE4Yjc4ZDM3MzllNzUxMWU3Yzg2MDdlZjlkMzY0MDk4MjhiMTUzMDgzNjMxMmEwMWQ2YTkxNWFhZWU5N2UmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9._JcV9-dKPMi0YPb4Y8ULKrcjQQsqep4Qj9r0fCLcx6U",
+      link: "https://duncan-to-do-list.netlify.app/",
     },
     {
       id: 3,
@@ -26,11 +26,11 @@ export const products = [
 
     {
       id: 4,
-      title: "E-COMMERCE APP",
-      tech: "React / Postman / MongoDB",
-      desc: "A full-stack E-Commerce app connected to a Rest API with functioning pages as well as a stripe payment feature.",
-      img: "https://user-images.githubusercontent.com/87501964/148622785-25850acb-f32d-48d6-a945-bd7293924c1f.png",
-      link: "https://duncan-e-commerce-app.netlify.app/",
+      title: "COLOR GENERATOR",
+      tech: "React",
+      desc: "Receive tints and shades of an entered color and copy to clipboard with a single click.",
+      img: "https://user-images.githubusercontent.com/87501964/148623754-cf33cedd-bd9e-4e95-8952-02cd8b7722fa.png",
+      link: "https://duncan-color-generator.netlify.app/",
     },
 
     {
@@ -44,11 +44,11 @@ export const products = [
 
     {
       id: 6,
-      title: "TO DO LIST",
-      tech: "React / Local Storage",
-      desc: "Use dynamic features and local storage to create your own To Do List and check off tasks.",
-      img: "https://user-images.githubusercontent.com/87501964/148825908-85560ff0-111d-45db-afe7-c87c8499adef.png",
-      link: "https://duncan-to-do-list.netlify.app/",
+      title: "E-COMMERCE APP",
+      tech: "React / Postman / MongoDB",
+      desc: "A full-stack E-Commerce app connected to a Rest API with functioning pages as well as a stripe payment feature.",
+      img: "https://user-images.githubusercontent.com/87501964/148622785-25850acb-f32d-48d6-a945-bd7293924c1f.png",
+      link: "https://duncan-e-commerce-app.netlify.app/",
     },
 
 
