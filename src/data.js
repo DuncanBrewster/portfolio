@@ -4,7 +4,7 @@ export const products = [
       title: "DIPLOMACY GUIDE",
       tech: "React / SVGs",
       desc: "A strategy guide for the board game diplomacy. Discover articles, openings, and videos made by the community through the years all while having an interactive map for reference.",
-      img: "https://user-images.githubusercontent.com/87501964/173902687-48291e01-763a-46b0-98e1-b1c06212dcaf.png",
+      img: "https://i.postimg.cc/JnGjnj8D/screencapture-diplomacyguide-2026-12-01-09-54-45.png",
       link: "https://www.diplomacyguide.com",
     },
     {
