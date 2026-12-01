@@ -12,7 +12,7 @@ export const products = [
       title: "BREWERY WAITLIST",
       tech: "React / CoPilot / Local Storage",
       desc: "Search and filter through breweries from the Open Brewery DB API.",
-      img: "https://private-user-images.githubusercontent.com/87501964/724392034-b6ef909c-94c1-4726-896a-05dc5a75ed18.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYwOTQwMDgsIm5iZiI6MTc5NjA5MzcwOCwicGF0aCI6Ii84NzUwMTk2NC83MjQzOTIwMzQtYjZlZjkwOWMtOTRjMS00NzI2LTg5NmEtMDVkYzVhNzVlZDE4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjAxVDAyNTUwOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThhZDE4Yjc4ZDM3MzllNzUxMWU3Yzg2MDdlZjlkMzY0MDk4MjhiMTUzMDgzNjMxMmEwMWQ2YTkxNWFhZWU5N2UmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9._JcV9-dKPMi0YPb4Y8ULKrcjQQsqep4Qj9r0fCLcx6U",
+      img: "https://i.postimg.cc/B6xz3w5Z/screencapture-brewery-waitlist-netlify-app-2026-11-30-19-53-13.png",
       link: "https://duncan-to-do-list.netlify.app/",
     },
     {
