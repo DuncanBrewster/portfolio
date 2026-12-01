@@ -1,11 +1,11 @@
 export const products = [
     {
       id: 1,
-      title: "E-COMMERCE APP",
-      tech: "React / Postman / MongoDB",
-      desc: "A full-stack E-Commerce app connected to a Rest API with functioning pages as well as a stripe payment feature.",
-      img: "https://user-images.githubusercontent.com/87501964/148622785-25850acb-f32d-48d6-a945-bd7293924c1f.png",
-      link: "https://duncan-e-commerce-app.netlify.app/",
+      title: "DIPLOMACY GUIDE",
+      tech: "React / SVGs",
+      desc: "A strategy guide for the board game diplomacy. Discover articles, openings, and videos made by the community through the years all while having an interactive map for reference.",
+      img: "https://user-images.githubusercontent.com/87501964/173902687-48291e01-763a-46b0-98e1-b1c06212dcaf.png",
+      link: "https://www.diplomacyguide.com",
     },
     {
       id: 2,
@@ -26,11 +26,11 @@ export const products = [
 
     {
       id: 4,
-      title: "DIPLOMACY GUIDE",
-      tech: "React / SVGs",
-      desc: "A strategy guide for the board game diplomacy. Discover articles, openings, and videos made by the community through the years all while having an interactive map for reference.",
-      img: "https://user-images.githubusercontent.com/87501964/173902687-48291e01-763a-46b0-98e1-b1c06212dcaf.png",
-      link: "https://www.diplomacyguide.com",
+      title: "E-COMMERCE APP",
+      tech: "React / Postman / MongoDB",
+      desc: "A full-stack E-Commerce app connected to a Rest API with functioning pages as well as a stripe payment feature.",
+      img: "https://user-images.githubusercontent.com/87501964/148622785-25850acb-f32d-48d6-a945-bd7293924c1f.png",
+      link: "https://duncan-e-commerce-app.netlify.app/",
     },
 
     {
