@@ -29,7 +29,7 @@ export const products = [
       title: "COLOR GENERATOR",
       tech: "React",
       desc: "Receive tints and shades of an entered color and copy to clipboard with a single click.",
-      img: "https://user-images.githubusercontent.com/87501964/148623754-cf33cedd-bd9e-4e95-8952-02cd8b7722fa.png",
+      img: "https://i.postimg.cc/90x3p3S9/screencapture-duncan-color-generator-netlify-app-2026-12-01-10-13-01.png",
       link: "https://duncan-color-generator.netlify.app/",
     },
 
@@ -38,7 +38,7 @@ export const products = [
       title: "RECIPE FINDER",
       tech: "React / Axios API",
       desc: "Type an ingredient and search the Edamam database for recipes.",
-      img: "https://user-images.githubusercontent.com/87501964/153552009-f7c736ed-ece1-4a41-8576-9be8d643ed31.png",
+      img: "https://i.postimg.cc/3wwtX4h6/Screenshot-2026-12-01-101832.png",
       link: "https://duncan-recipe-app.netlify.app/",
     },
 
