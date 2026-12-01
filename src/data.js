@@ -9,19 +9,19 @@ export const products = [
     },
     {
       id: 2,
-      title: "BREWERY WAITLIST",
-      tech: "React / CoPilot / Local Storage",
-      desc: "Search and filter through breweries from the Open Brewery DB API.",
-      img: "https://i.postimg.cc/B6xz3w5Z/screencapture-brewery-waitlist-netlify-app-2026-11-30-19-53-13.png",
-      link: "https://duncan-to-do-list.netlify.app/",
-    },
-    {
-      id: 3,
       title: "MOVIE APP",
       tech: "React / Fetch API",
       desc: "Search for movies from the Moviedb database and read their overviews and ratings.",
       img: "https://user-images.githubusercontent.com/87501964/148623580-8c4a2273-8f0e-42a2-8a87-eac3efa9ddb2.png",
       link: "https://duncan-movie-app.netlify.app/",
+    },
+    {
+      id: 3,
+      title: "BREWERY WAITLIST",
+      tech: "React / CoPilot / Local Storage",
+      desc: "Search and filter through breweries from the Open Brewery DB API.",
+      img: "https://i.postimg.cc/B6xz3w5Z/screencapture-brewery-waitlist-netlify-app-2026-11-30-19-53-13.png",
+      link: "https://brewery-waitlist.netlify.app",
     },
 
     {
